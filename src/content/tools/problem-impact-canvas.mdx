@@ -1,6 +1,6 @@
 ---
 title: Problem impact canvas
-description: A structured canvas for slowing down solutionism and creating shared understanding before teams commit to action.
+description: A canvas for framing complex problems, identifying user needs and formulating meaningful outcomes before committing to solutions.
 date: 2025-09-22
 status: usable
 maturity: developing
@@ -15,14 +15,14 @@ tags:
 tool_type: canvas
 use_when:
   - A team is moving too quickly from problem to solution.
-  - A complex challenge needs to be made visible before decisions are made.
+  - The problem has already been defined but is poorly understood.
   - Stakeholders need a shared way to understand impact, not just activity.
   - Existing goals, roadmaps or OKRs lack enough problem context.
 helps_with:
   - Clarifying what is actually happening
   - Understanding who is affected
-  - Connecting problems to outcomes
-  - Slowing premature solutioneering
+  - Identifying unmet user needs
+  - Formulating meaningful outcomes
 inputs:
   - A messy or poorly framed challenge
   - People or groups affected by the problem
@@ -30,8 +30,8 @@ inputs:
   - A willingness to pause before choosing solutions
 outputs:
   - A clearer problem frame
-  - A shared view of impact
-  - Two or three outcomes that describe meaningful improvement
+  - Candidate needs grounded in the experiences of affected parties
+  - Two or three outcomes that can inform objectives and key results
   - A short driver statement that explains why action is needed
 preview_image:
   src: /images/tools/problem-impact-canvas/problem-impact-canvas-preview.png
@@ -51,7 +51,11 @@ downloads:
 
 import VisualSignal from '../../components/VisualSignal.astro'
 
-The Problem Impact Canvas helps people clarify what is happening now, who is affected, why the situation matters, what needs to change and what outcomes would show meaningful improvement.
+I developed the Problem Impact Canvas to help bridge the gap between understanding a problem and deciding what we want to achieve.
+
+This can be particularly difficult in public services, where the problem space is often more opaque than in market-oriented work and the problem itself may have been defined long before anyone starts investigating it.
+
+Drawing on Sociocracy 3.0's pattern of [navigating via tension](https://patterns.sociocracy30.org/navigate-via-tension.html), I've found it useful to start with the dissonance between the reality we experience and the reality we would prefer. It gives us a way to reopen problem framings that have already become fixed and investigate what needs to change, for whom and why.
 
 It is designed for the moment before delivery language takes over: before the roadmap, before the solution, before the metric becomes the point. It gives teams a shared frame for understanding the problem they are actually trying to address.
 
@@ -95,6 +99,22 @@ The canvas asks teams to work through eight connected areas:
 The canvas does not assume the problem is already understood.
 
 It separates reality, impact, needs and outcomes so that teams can see where they are making assumptions. This makes it useful for early discovery, policy work, service design, organisational change and any situation where different people hold different versions of the problem.
+
+## Connecting needs and outcomes
+
+The canvas isn't intended to replace user needs, objectives and key results (OKRs) or impact mapping. It helps establish the context in which those things become useful.
+
+Understanding who is affected and how gives us a starting point for articulating user needs. Exploring what would happen if those needs were met helps us formulate outcomes. At this stage both may be provisional. They give us something to investigate rather than something we can assume to be true.
+
+<VisualSignal
+  src="/images/tools/problem-impact-canvas/problem-framing-to-outcomes.svg"
+  alt="The tension between current and preferred reality informs user needs and outcomes, which together inform OKRs, impact mapping and experiments. Learning feeds back into the problem frame."
+  caption="Connecting problem framing to outcome-driven design."
+/>
+
+The outcomes can inform objectives; indicators and key results can be developed to help us understand whether we are making progress. As we learn more about people's needs and the effects of our interventions, we can revisit the canvas and challenge our original framing.
+
+I'm also exploring how needs, evidence and outcomes can be held as reusable knowledge through [Civic Design Intelligence](../../labs/civic-design-intelligence/).
 
 ## Public method note
 
