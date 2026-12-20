@@ -62,7 +62,7 @@ for (const path of sourceFiles) {
   }
 
   const downloadLinks = [
-    ...content.matchAll(/(?:^|[\s"'(=])(?:https:\/\/happygeneralist\.com)?(\/(?:downloads|wp-content\/uploads)\/[^"'()\s<>?#]+)/gm)
+    ...content.matchAll(/(?:^|[\s"'(=])(?:https:\/\/happygeneralist\.com)?(\/downloads\/[^"'()\s<>?#]+|\/wp-content\/uploads\/[^"'()\s<>?#]+\.(?:pdf|zip|docx?|xlsx?|pptx?|csv))(?=$|[\s"'()<>?#])/gim)
   ].map((match) => match[1])
 
   for (const href of new Set(downloadLinks)) {
