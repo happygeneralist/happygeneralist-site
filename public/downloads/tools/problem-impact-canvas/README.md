@@ -1,25 +1,9 @@
 # Problem Impact Canvas downloads
 
-Put public downloadable assets for the Problem Impact Canvas tool page in this folder.
+The original public v1.4 printable PDF is stored here at `problem-impact-canvas-v1.4.pdf`.
 
-Recommended files:
+Public canonical asset: `/downloads/tools/problem-impact-canvas/problem-impact-canvas-v1.4.pdf`.
 
-```text
-problem-impact-canvas-v1.4.pdf
-problem-impact-canvas-v1.4.png
-```
+The tool page intentionally uses `/wp-content/uploads/2025/09/problem-impact-canvas-v1.4.pdf` for now to preserve the historic public URL and existing URL-based GA4 download tracking. Both paths serve identical PDF bytes; the site verifier checks this. If the primary URL changes later, review the GA4 event's link_url matching condition first.
 
-Use the PDF as the primary download for people who want to print or use the canvas.
-
-Use the PNG only if you want to offer an image version as a secondary download.
-
-Reference these files from tool frontmatter as:
-
-```yaml
-downloads:
-  - label: Download the canvas
-    href: /happygeneralist-site/downloads/tools/problem-impact-canvas/problem-impact-canvas-v1.4.pdf
-    type: PDF
-```
-
-When the site moves to `happygeneralist.com`, the `/happygeneralist-site/` base path will be removed. In Astro components, download paths should normally be resolved with `import.meta.env.BASE_URL` rather than hard-coded.
+Recovered from the original published-version PDF in the author's archive (87,107 bytes); no content changes were made.

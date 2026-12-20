@@ -62,16 +62,30 @@ for (const path of sourceFiles) {
   }
 
   const downloadLinks = [
-    ...content.matchAll(/href=["'](\/downloads\/[^"']+)["']/g),
-    ...content.matchAll(/["'](\/downloads\/[^"']+)["']/g)
+    ...content.matchAll(/(?:^|[\s"'(=])(?:https:\/\/happygeneralist\.com)?(\/(?:downloads|wp-content\/uploads)\/[^"'()\s<>?#]+)/gm)
   ].map((match) => match[1])
 
   for (const href of new Set(downloadLinks)) {
-    const publicPath = `public${href}`
-    if (!existsSync(join(root, publicPath))) {
+    const publicPath = join(root, 'public', href.slice(1))
+    if (!existsSync(publicPath) || !statSync(publicPath).isFile()) {
       fail(`${path} references missing download: ${href}`)
     }
   }
+}
+
+// Keep the historic public URL working for existing links and analytics.
+const canvasCanonical = 'public/downloads/tools/problem-impact-canvas/problem-impact-canvas-v1.4.pdf'
+const canvasLegacy = 'public/wp-content/uploads/2025/09/problem-impact-canvas-v1.4.pdf'
+for (const path of [canvasCanonical, canvasLegacy]) {
+  if (!existsSync(join(root, path)) || !statSync(join(root, path)).isFile()) {
+    fail(`${path} is missing`)
+  } else if (readFileSync(join(root, path)).subarray(0, 5).toString('ascii') !== '%PDF-') {
+    fail(`${path} is not a PDF`)
+  }
+}
+if ([canvasCanonical, canvasLegacy].every((path) => existsSync(join(root, path)) && statSync(join(root, path)).isFile()) &&
+    !readFileSync(join(root, canvasCanonical)).equals(readFileSync(join(root, canvasLegacy)))) {
+  fail('Canvas PDF and legacy compatibility copy differ')
 }
 
 for (const path of publicFiles) {
