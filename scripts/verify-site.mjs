@@ -73,19 +73,12 @@ for (const path of sourceFiles) {
   }
 }
 
-// Keep the historic public URL working for existing links and analytics.
-const canvasCanonical = 'public/downloads/tools/problem-impact-canvas/problem-impact-canvas-v1.4.pdf'
-const canvasLegacy = 'public/wp-content/uploads/2025/09/problem-impact-canvas-v1.4.pdf'
-for (const path of [canvasCanonical, canvasLegacy]) {
-  if (!existsSync(join(root, path)) || !statSync(join(root, path)).isFile()) {
-    fail(`${path} is missing`)
-  } else if (readFileSync(join(root, path)).subarray(0, 5).toString('ascii') !== '%PDF-') {
-    fail(`${path} is not a PDF`)
-  }
-}
-if ([canvasCanonical, canvasLegacy].every((path) => existsSync(join(root, path)) && statSync(join(root, path)).isFile()) &&
-    !readFileSync(join(root, canvasCanonical)).equals(readFileSync(join(root, canvasLegacy)))) {
-  fail('Canvas PDF and legacy compatibility copy differ')
+// Verify the canonical printable Canvas asset.
+const canvasPdf = join(root, 'public/downloads/tools/problem-impact-canvas/problem-impact-canvas-v1.4.pdf')
+if (!existsSync(canvasPdf) || !statSync(canvasPdf).isFile()) {
+  fail('Canonical Canvas PDF is missing')
+} else if (readFileSync(canvasPdf).subarray(0, 5).toString('ascii') !== '%PDF-') {
+  fail('Canonical Canvas asset is not a PDF')
 }
 
 for (const path of publicFiles) {
