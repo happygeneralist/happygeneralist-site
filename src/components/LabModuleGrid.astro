@@ -1,0 +1,15 @@
+---
+interface Props { columns?: 3 | 4 | 5; timeline?: boolean }
+const { columns = 3, timeline = false } = Astro.props
+---
+<div class:list={['lab-module-grid', { 'lab-module-grid--timeline': timeline }]} style={`--module-columns:${columns}`}>
+  <slot />
+</div>
+<style>
+  .lab-module-grid { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .lab-module-grid > :global(*) { min-width: 0; }
+  .lab-module-grid :global(h3) { margin-top: var(--space-2); }
+  .lab-module-grid--timeline > :global(*) { padding-top: var(--space-3); border-top: 2px solid var(--colour-border); }
+  @media (min-width: 620px) { .lab-module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1100px) { .lab-module-grid { grid-template-columns: repeat(var(--module-columns), minmax(0, 1fr)); } }
+</style>
