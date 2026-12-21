@@ -80,6 +80,7 @@ const labs = defineCollection({
     layout_mode: z.enum(['standard', 'magazine', 'canvas', 'interactive']).optional(),
     project_status: z.enum(['concept', 'active', 'paused', 'complete', 'archived']).default('concept'),
     preview_image: imageAssetSchema.optional(),
+    listing_image: imageAssetSchema.optional(),
     source_repos: z.array(z.string()).default([]),
     outputs: z.array(z.string()).default([])
   })
