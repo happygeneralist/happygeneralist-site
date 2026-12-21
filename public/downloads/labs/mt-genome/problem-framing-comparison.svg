@@ -1,0 +1,713 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1440" width="1920" height="1440" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Comparing problem framing tools</title><desc id="desc">Six methods compared through the MT Genome: qualitative components, structural relationships, inquiry orientations, collaborative outcomes, integration pathways and a recombination example.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#167F72"/></marker></defs>
+<rect x="0" y="0" width="1920" height="1440" rx="0" fill="#FFFFFF"/>
+<rect x="44" y="40" width="9" height="85" rx="4" fill="#167F72"/>
+<text x="73" y="80" font-size="52" font-weight="750" fill="#142A2D" text-anchor="start">Comparing problem framing tools</text>
+<text x="74" y="119" font-size="29" fill="#536668">Six methods compared through the <tspan font-weight="750" fill="#142A2D">MT Genome</tspan></text>
+<text x="1190" y="65" font-size="20" fill="#536668">The <tspan font-weight="750" fill="#142A2D">MT Genome</tspan> reveals shared components,</text>
+<text x="1190" y="93" font-size="20" font-weight="400" fill="#536668" text-anchor="start">different mechanics and routes into other methods.</text>
+<text x="1190" y="121" font-size="20" font-weight="400" fill="#536668" text-anchor="start">Choose, connect and recombine to fit the context.</text>
+<g transform="translate(0 20)">
+<text x="46" y="148" font-size="17" font-weight="750" fill="#167F72" text-anchor="start">01   UNDERSTAND THE METHODS</text>
+<text x="46" y="194" font-size="28" font-weight="700" fill="#142A2D" text-anchor="start">Component landscape</text>
+<text x="46" y="222" font-size="17" font-weight="400" fill="#536668" text-anchor="start">What each method explicitly or indirectly addresses</text>
+<text x="339.5" y="254" font-size="15" font-weight="650" fill="#142A2D" text-anchor="middle">PIC</text>
+<text x="411.5" y="254" font-size="13" font-weight="650" fill="#142A2D" text-anchor="middle">Strategyzer</text>
+<text x="483.5" y="254" font-size="15" font-weight="650" fill="#142A2D" text-anchor="middle">Griffith</text>
+<text x="555.5" y="254" font-size="15" font-weight="650" fill="#142A2D" text-anchor="middle">MITRE</text>
+<text x="627.5" y="254" font-size="15" font-weight="650" fill="#142A2D" text-anchor="middle">Nesta</text>
+<text x="699.5" y="244" font-size="15" font-weight="650" fill="#142A2D" text-anchor="middle">Problem</text>
+<text x="699.5" y="261" font-size="15" font-weight="650" fill="#142A2D" text-anchor="middle">Tree</text>
+<rect x="46" y="274.0" width="5" height="20" rx="2" fill="#4C83AE"/>
+<text x="59" y="290.0" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Affected parties</text>
+<g data-method="PIC" data-component="Affected parties" data-state="E"><title>PIC — Affected parties: affected-party prompt</title>
+<rect x="306" y="274.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="339.5" cy="284.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Strategyzer" data-component="Affected parties" data-state="E"><title>Strategyzer — Affected parties: stakeholder prompt</title>
+<rect x="378" y="274.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="411.5" cy="284.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Griffith" data-component="Affected parties" data-state="E"><title>Griffith — Affected parties: whose problem and interests</title>
+<rect x="450" y="274.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="483.5" cy="284.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="MITRE" data-component="Affected parties" data-state="E"><title>MITRE — Affected parties: lived experience and excluded groups</title>
+<rect x="522" y="274.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="555.5" cy="284.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Nesta" data-component="Affected parties" data-state="E"><title>Nesta — Affected parties: who is affected</title>
+<rect x="594" y="274.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="627.5" cy="284.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Problem Tree" data-component="Affected parties" data-state="S"><title>Problem Tree — Affected parties: political actors discussed, no party map</title>
+<rect x="666" y="274.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="699.5" cy="284.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M699.5 280.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<rect x="46" y="299.5" width="5" height="20" rx="2" fill="#4C83AE"/>
+<text x="59" y="315.5" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Current reality</text>
+<g data-method="PIC" data-component="Current reality" data-state="E"><title>PIC — Current reality: current reality prompt</title>
+<rect x="306" y="299.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="339.5" cy="309.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Strategyzer" data-component="Current reality" data-state="E"><title>Strategyzer — Current reality: blockers and enablers</title>
+<rect x="378" y="299.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="411.5" cy="309.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Griffith" data-component="Current reality" data-state="E"><title>Griffith — Current reality: initial statement and rich picture</title>
+<rect x="450" y="299.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="483.5" cy="309.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="MITRE" data-component="Current reality" data-state="E"><title>MITRE — Current reality: symptoms and current barriers</title>
+<rect x="522" y="299.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="555.5" cy="309.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Nesta" data-component="Current reality" data-state="E"><title>Nesta — Current reality: issue and sociocultural context</title>
+<rect x="594" y="299.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="627.5" cy="309.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Problem Tree" data-component="Current reality" data-state="E"><title>Problem Tree — Current reality: focal issue and causes</title>
+<rect x="666" y="299.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="699.5" cy="309.5" r="4" fill="#FFFFFF"/>
+</g>
+<rect x="46" y="325.0" width="5" height="20" rx="2" fill="#CB9553"/>
+<text x="59" y="341.0" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Consequences / impact</text>
+<g data-method="PIC" data-component="Consequences / impact" data-state="E"><title>PIC — Consequences / impact: current impact prompt</title>
+<rect x="306" y="325.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="339.5" cy="335.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Strategyzer" data-component="Consequences / impact" data-state="S"><title>Strategyzer — Consequences / impact: pains and failures, no distinct impact field</title>
+<rect x="378" y="325.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="411.5" cy="335.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M411.5 331.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Griffith" data-component="Consequences / impact" data-state="E"><title>Griffith — Consequences / impact: why the issue matters</title>
+<rect x="450" y="325.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="483.5" cy="335.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="MITRE" data-component="Consequences / impact" data-state="E"><title>MITRE — Consequences / impact: consequences for affected people</title>
+<rect x="522" y="325.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="555.5" cy="335.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Nesta" data-component="Consequences / impact" data-state="S"><title>Nesta — Consequences / impact: importance and investment evidence, not detailed consequences</title>
+<rect x="594" y="325.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="627.5" cy="335.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M627.5 331.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Problem Tree" data-component="Consequences / impact" data-state="E"><title>Problem Tree — Consequences / impact: consequences are branches</title>
+<rect x="666" y="325.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="699.5" cy="335.0" r="4" fill="#FFFFFF"/>
+</g>
+<rect x="46" y="350.5" width="5" height="20" rx="2" fill="#CB9553"/>
+<text x="59" y="366.5" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Tension articulation</text>
+<g data-method="PIC" data-component="Tension articulation" data-state="E"><title>PIC — Tension articulation: main tension and reality contrast</title>
+<rect x="306" y="350.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="339.5" cy="360.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Strategyzer" data-component="Tension articulation" data-state="S"><title>Strategyzer — Tension articulation: gap defines problem, no explicit tension statement</title>
+<rect x="378" y="350.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="411.5" cy="360.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M411.5 356.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Griffith" data-component="Tension articulation" data-state="S"><title>Griffith — Tension articulation: contrast of initial frame and success</title>
+<rect x="450" y="350.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="483.5" cy="360.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M483.5 356.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="MITRE" data-component="Tension articulation" data-state="S"><title>MITRE — Tension articulation: current versus desired conditions</title>
+<rect x="522" y="350.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="555.5" cy="360.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M555.5 356.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Nesta" data-component="Tension articulation" data-state="N"><title>Nesta — Tension articulation: no tension mechanism identified</title>
+<rect x="594" y="350.5" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M622.5 360.5h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-method="Problem Tree" data-component="Tension articulation" data-state="N"><title>Problem Tree — Tension articulation: no reality contrast in core tree</title>
+<rect x="666" y="350.5" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M694.5 360.5h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="46" y="376.0" width="5" height="20" rx="2" fill="#CB9553"/>
+<text x="59" y="392.0" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Existing enablers</text>
+<g data-method="PIC" data-component="Existing enablers" data-state="S"><title>PIC — Existing enablers: current reality may record workarounds and assets</title>
+<rect x="306" y="376.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="339.5" cy="386.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M339.5 382.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Strategyzer" data-component="Existing enablers" data-state="E"><title>Strategyzer — Existing enablers: dedicated enablers prompt</title>
+<rect x="378" y="376.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="411.5" cy="386.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Griffith" data-component="Existing enablers" data-state="S"><title>Griffith — Existing enablers: positive deviance in handbook, no dedicated field</title>
+<rect x="450" y="376.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="483.5" cy="386.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M483.5 382.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="MITRE" data-component="Existing enablers" data-state="S"><title>MITRE — Existing enablers: comparison with groups avoiding or mitigating problem, not existing assets</title>
+<rect x="522" y="376.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="555.5" cy="386.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M555.5 382.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Nesta" data-component="Existing enablers" data-state="S"><title>Nesta — Existing enablers: capacities as alternative framing in guidance</title>
+<rect x="594" y="376.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="627.5" cy="386.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M627.5 382.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Problem Tree" data-component="Existing enablers" data-state="S"><title>Problem Tree — Existing enablers: opportunities and resources in guidance</title>
+<rect x="666" y="376.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="699.5" cy="386.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M699.5 382.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<rect x="46" y="401.5" width="5" height="20" rx="2" fill="#CB9553"/>
+<text x="59" y="417.5" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Causal decomposition</text>
+<g data-method="PIC" data-component="Causal decomposition" data-state="S"><title>PIC — Causal decomposition: impact and barriers, not causal tree</title>
+<rect x="306" y="401.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="339.5" cy="411.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M339.5 407.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Strategyzer" data-component="Causal decomposition" data-state="S"><title>Strategyzer — Causal decomposition: blockers, not structured causal analysis</title>
+<rect x="378" y="401.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="411.5" cy="411.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M411.5 407.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Griffith" data-component="Causal decomposition" data-state="E"><title>Griffith — Causal decomposition: underlying problem and five whys</title>
+<rect x="450" y="401.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="483.5" cy="411.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="MITRE" data-component="Causal decomposition" data-state="S"><title>MITRE — Causal decomposition: barriers and symptoms, avoid unsupported causal claims</title>
+<rect x="522" y="401.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="555.5" cy="411.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M555.5 407.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Nesta" data-component="Causal decomposition" data-state="S"><title>Nesta — Causal decomposition: social factors and deeper issue in guidance</title>
+<rect x="594" y="401.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="627.5" cy="411.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M627.5 407.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Problem Tree" data-component="Causal decomposition" data-state="E"><title>Problem Tree — Causal decomposition: causes and consequences mapped</title>
+<rect x="666" y="401.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="699.5" cy="411.5" r="4" fill="#FFFFFF"/>
+</g>
+<rect x="46" y="427.0" width="5" height="20" rx="2" fill="#9276B5"/>
+<text x="59" y="443.0" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Institutional reflection</text>
+<g data-method="PIC" data-component="Institutional reflection" data-state="S"><title>PIC — Institutional reflection: internal affected parties and current constraints</title>
+<rect x="306" y="427.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="339.5" cy="437.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M339.5 433.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Strategyzer" data-component="Institutional reflection" data-state="N"><title>Strategyzer — Institutional reflection: no reflexive institutional prompt</title>
+<rect x="378" y="427.0" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M406.5 437.0h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-method="Griffith" data-component="Institutional reflection" data-state="S"><title>Griffith — Institutional reflection: interests and beneficiaries can reveal contribution</title>
+<rect x="450" y="427.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="483.5" cy="437.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M483.5 433.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="MITRE" data-component="Institutional reflection" data-state="E"><title>MITRE — Institutional reflection: explicit organisational contribution question</title>
+<rect x="522" y="427.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="555.5" cy="437.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Nesta" data-component="Institutional reflection" data-state="N"><title>Nesta — Institutional reflection: no explicit self-examination prompt</title>
+<rect x="594" y="427.0" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M622.5 437.0h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-method="Problem Tree" data-component="Institutional reflection" data-state="N"><title>Problem Tree — Institutional reflection: no self-examination prompt</title>
+<rect x="666" y="427.0" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M694.5 437.0h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="46" y="452.5" width="5" height="20" rx="2" fill="#9276B5"/>
+<text x="59" y="468.5" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Alternative framings</text>
+<g data-method="PIC" data-component="Alternative framings" data-state="S"><title>PIC — Alternative framings: reopen inherited framings; no forced alternatives</title>
+<rect x="306" y="452.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="339.5" cy="462.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M339.5 458.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Strategyzer" data-component="Alternative framings" data-state="S"><title>Strategyzer — Alternative framings: revise assumptions in wider playbook</title>
+<rect x="378" y="452.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="411.5" cy="462.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M411.5 458.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Griffith" data-component="Alternative framings" data-state="E"><title>Griffith — Alternative framings: three alternative frames</title>
+<rect x="450" y="452.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="483.5" cy="462.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="MITRE" data-component="Alternative framings" data-state="E"><title>MITRE — Alternative framings: reframe and compare other contexts</title>
+<rect x="522" y="452.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="555.5" cy="462.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Nesta" data-component="Alternative framings" data-state="E"><title>Nesta — Alternative framings: alternative framing prompt</title>
+<rect x="594" y="452.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="627.5" cy="462.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Problem Tree" data-component="Alternative framings" data-state="S"><title>Problem Tree — Alternative framings: rearrange causes and refine focal issue</title>
+<rect x="666" y="452.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="699.5" cy="462.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M699.5 458.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<rect x="46" y="478.0" width="5" height="20" rx="2" fill="#318D7E"/>
+<text x="59" y="494.0" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Preferred reality</text>
+<g data-method="PIC" data-component="Preferred reality" data-state="E"><title>PIC — Preferred reality: preferred reality prompt</title>
+<rect x="306" y="478.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="339.5" cy="488.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Strategyzer" data-component="Preferred reality" data-state="E"><title>Strategyzer — Preferred reality: desired outcomes</title>
+<rect x="378" y="478.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="411.5" cy="488.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Griffith" data-component="Preferred reality" data-state="E"><title>Griffith — Preferred reality: success and directional goals</title>
+<rect x="450" y="478.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="483.5" cy="488.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="MITRE" data-component="Preferred reality" data-state="E"><title>MITRE — Preferred reality: desired condition in reframing</title>
+<rect x="522" y="478.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="555.5" cy="488.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Nesta" data-component="Preferred reality" data-state="N"><title>Nesta — Preferred reality: no future state prompt</title>
+<rect x="594" y="478.0" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M622.5 488.0h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-method="Problem Tree" data-component="Preferred reality" data-state="N"><title>Problem Tree — Preferred reality: objectives tree is separate</title>
+<rect x="666" y="478.0" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M694.5 488.0h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="46" y="503.5" width="5" height="20" rx="2" fill="#318D7E"/>
+<text x="59" y="519.5" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">User needs / jobs</text>
+<g data-method="PIC" data-component="User needs / jobs" data-state="E"><title>PIC — User needs / jobs: solution-neutral user needs</title>
+<rect x="306" y="503.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="339.5" cy="513.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Strategyzer" data-component="User needs / jobs" data-state="E"><title>Strategyzer — User needs / jobs: stakeholder jobs to accomplish</title>
+<rect x="378" y="503.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="411.5" cy="513.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Griffith" data-component="User needs / jobs" data-state="E"><title>Griffith — User needs / jobs: human perspective and need prompt</title>
+<rect x="450" y="503.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="483.5" cy="513.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="MITRE" data-component="User needs / jobs" data-state="S"><title>MITRE — User needs / jobs: stakeholder problem in action question</title>
+<rect x="522" y="503.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="555.5" cy="513.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M555.5 509.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Nesta" data-component="User needs / jobs" data-state="S"><title>Nesta — User needs / jobs: guidance mentions needs as a framing lens</title>
+<rect x="594" y="503.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="627.5" cy="513.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M627.5 509.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Problem Tree" data-component="User needs / jobs" data-state="N"><title>Problem Tree — User needs / jobs: no needs formulation prompt</title>
+<rect x="666" y="503.5" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M694.5 513.5h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="46" y="529.0" width="5" height="20" rx="2" fill="#318D7E"/>
+<text x="59" y="545.0" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Outcome formulation</text>
+<g data-method="PIC" data-component="Outcome formulation" data-state="E"><title>PIC — Outcome formulation: distinct outcomes prompt</title>
+<rect x="306" y="529.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="339.5" cy="539.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Strategyzer" data-component="Outcome formulation" data-state="E"><title>Strategyzer — Outcome formulation: desired outcomes prompt</title>
+<rect x="378" y="529.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="411.5" cy="539.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Griffith" data-component="Outcome formulation" data-state="E"><title>Griffith — Outcome formulation: success and directional goals</title>
+<rect x="450" y="529.0" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="483.5" cy="539.0" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="MITRE" data-component="Outcome formulation" data-state="S"><title>MITRE — Outcome formulation: objective in actionable question, no distinct outcomes field</title>
+<rect x="522" y="529.0" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="555.5" cy="539.0" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M555.5 535.0a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Nesta" data-component="Outcome formulation" data-state="N"><title>Nesta — Outcome formulation: no outcomes prompt</title>
+<rect x="594" y="529.0" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M622.5 539.0h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-method="Problem Tree" data-component="Outcome formulation" data-state="N"><title>Problem Tree — Outcome formulation: objectives tree is a separate follow-on</title>
+<rect x="666" y="529.0" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M694.5 539.0h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="46" y="554.5" width="5" height="20" rx="2" fill="#8A929C"/>
+<text x="59" y="570.5" font-size="18" font-weight="400" fill="#142A2D" text-anchor="start">Success measures</text>
+<g data-method="PIC" data-component="Success measures" data-state="S"><title>PIC — Success measures: later connection to key results</title>
+<rect x="306" y="554.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="339.5" cy="564.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M339.5 560.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Strategyzer" data-component="Success measures" data-state="E"><title>Strategyzer — Success measures: success metrics prompt</title>
+<rect x="378" y="554.5" width="67" height="20" rx="10" fill="#167F72"/>
+<circle cx="411.5" cy="564.5" r="4" fill="#FFFFFF"/>
+</g>
+<g data-method="Griffith" data-component="Success measures" data-state="S"><title>Griffith — Success measures: measurable targets in guidance, not universal</title>
+<rect x="450" y="554.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="483.5" cy="564.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M483.5 560.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="MITRE" data-component="Success measures" data-state="S"><title>MITRE — Success measures: measurable statement recommended, no metric field</title>
+<rect x="522" y="554.5" width="67" height="20" rx="10" fill="#BCE2D5"/>
+<circle cx="555.5" cy="564.5" r="4" fill="none" stroke="#167F72" stroke-width="2"/>
+<path d="M555.5 560.5a4 4 0 0 0 0 8z" fill="#167F72"/>
+</g>
+<g data-method="Nesta" data-component="Success measures" data-state="N"><title>Nesta — Success measures: evidence for investment is not success measurement</title>
+<rect x="594" y="554.5" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M622.5 564.5h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-method="Problem Tree" data-component="Success measures" data-state="N"><title>Problem Tree — Success measures: no metric prompt</title>
+<rect x="666" y="554.5" width="67" height="20" rx="10" fill="#F0F2F1"/>
+<path d="M694.5 564.5h10" stroke="#536668" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="46" y="594" width="33" height="15" rx="7" fill="#167F72"/>
+<text x="89" y="607" font-size="17" font-weight="500" fill="#536668" text-anchor="start">Explicit</text>
+<rect x="256" y="594" width="33" height="15" rx="7" fill="#BCE2D5"/>
+<text x="299" y="607" font-size="17" font-weight="500" fill="#536668" text-anchor="start">Supporting</text>
+<rect x="466" y="594" width="33" height="15" rx="7" fill="#F0F2F1"/>
+<text x="509" y="607" font-size="17" font-weight="500" fill="#536668" text-anchor="start">Not explicit</text>
+<text x="46" y="634" font-size="15" font-weight="400" fill="#536668" text-anchor="start">Row colours link to the proposed component families; coding is qualitative.</text>
+<text x="776" y="194" font-size="28" font-weight="700" fill="#142A2D" text-anchor="start">Method structures</text>
+<text x="776" y="222" font-size="17" font-weight="400" fill="#536668" text-anchor="start">Selected relationships, not mandatory sequences</text>
+<text x="776" y="245" font-size="18" font-weight="650" fill="#142A2D" text-anchor="start">PIC</text>
+<text x="776" y="262" font-size="13" font-weight="400" fill="#536668" text-anchor="start">Problem Impact</text>
+<text x="776" y="276" font-size="13" font-weight="400" fill="#536668" text-anchor="start">Canvas</text>
+<text x="776" y="308" font-size="18" font-weight="650" fill="#142A2D" text-anchor="start">Strategyzer</text>
+<text x="776" y="325" font-size="13" font-weight="400" fill="#536668" text-anchor="start">Problem Framing Map</text>
+<text x="776" y="371" font-size="18" font-weight="650" fill="#142A2D" text-anchor="start">Griffith</text>
+<text x="776" y="388" font-size="13" font-weight="400" fill="#536668" text-anchor="start">Problem Framing</text>
+<text x="776" y="402" font-size="13" font-weight="400" fill="#536668" text-anchor="start">Canvas</text>
+<text x="776" y="434" font-size="18" font-weight="650" fill="#142A2D" text-anchor="start">MITRE</text>
+<text x="776" y="451" font-size="13" font-weight="400" fill="#536668" text-anchor="start">Problem Framing</text>
+<text x="776" y="465" font-size="13" font-weight="400" fill="#536668" text-anchor="start">Canvas V3</text>
+<text x="776" y="497" font-size="18" font-weight="650" fill="#142A2D" text-anchor="start">Nesta</text>
+<text x="776" y="514" font-size="13" font-weight="400" fill="#536668" text-anchor="start">Problem Definition</text>
+<text x="776" y="560" font-size="18" font-weight="650" fill="#142A2D" text-anchor="start">Problem Tree</text>
+<text x="776" y="577" font-size="13" font-weight="400" fill="#536668" text-anchor="start">ODI guidance</text>
+<rect x="925" y="236" width="115" height="32" rx="16.0" fill="#D5E9F4"/>
+<text x="982.5" y="257.78" font-size="17" font-weight="500" fill="#142A2D" text-anchor="middle">Current</text>
+<rect x="1060" y="236" width="95" height="32" rx="16.0" fill="#F5E4C2"/>
+<text x="1107.5" y="257.78" font-size="17" font-weight="500" fill="#142A2D" text-anchor="middle">Tension</text>
+<rect x="1175" y="236" width="120" height="32" rx="16.0" fill="#D6EDE1"/>
+<text x="1235.0" y="257.78" font-size="17" font-weight="500" fill="#142A2D" text-anchor="middle">Preferred</text>
+<path d="M1040 252H1060 M1155 252H1175" stroke="#528B83" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1108 268v8" stroke="#528B83" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1108" y="284" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Impact · User needs · Outcomes · Driver</text>
+<rect x="925" y="299" width="70" height="32" rx="16.0" fill="#D5E9F4"/>
+<text x="960.0" y="320.78" font-size="17" font-weight="500" fill="#142A2D" text-anchor="middle">Jobs</text>
+<rect x="1018" y="293" width="112" height="25" rx="12.5" fill="#F5E4C2"/>
+<text x="1074.0" y="310.6" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Blockers</text>
+<rect x="1018" y="322" width="112" height="25" rx="12.5" fill="#F5E4C2"/>
+<text x="1074.0" y="339.6" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Enablers</text>
+<path d="M995 315h10v-9h13 M1005 315v19h13 M1130 306h12v9h13 M1130 334h12v-19" stroke="#528B83" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1155" y="299" width="100" height="32" rx="16.0" fill="#D6EDE1"/>
+<text x="1205.0" y="320.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Outcomes</text>
+<path d="M1255 315H1269" stroke="#167F72" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1274" y="299" width="75" height="32" rx="16.0" fill="#E6E9EB"/>
+<text x="1311.5" y="320.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Metrics</text>
+<rect x="925" y="354" width="114" height="26" rx="13.0" fill="#E9DDF2"/>
+<text x="982.0" y="372.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Perspectives</text>
+<path d="M982.0 380v7H1110v6" stroke="#528B83" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1047" y="354" width="98" height="26" rx="13.0" fill="#E9DDF2"/>
+<text x="1096.0" y="372.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Complexity</text>
+<path d="M1096.0 380v7H1110v6" stroke="#528B83" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1153" y="354" width="76" height="26" rx="13.0" fill="#F5E4C2"/>
+<text x="1191.0" y="372.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Causes</text>
+<path d="M1191.0 380v7H1110v6" stroke="#528B83" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1110" y="410" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Reframe · Success · Low-cost tests</text>
+<rect x="925" y="418" width="140" height="30" rx="15.0" fill="#F5E4C2"/>
+<text x="995.0" y="438.78" font-size="17" font-weight="500" fill="#142A2D" text-anchor="middle">Look inward</text>
+<rect x="1075" y="418" width="140" height="30" rx="15.0" fill="#E9DDF2"/>
+<text x="1145.0" y="438.78" font-size="17" font-weight="500" fill="#142A2D" text-anchor="middle">Look outward</text>
+<path d="M995 448v7H1070v8 M1145 448v7H1070" stroke="#528B83" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1070" y="480" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Reframed problem + action question</text>
+<rect x="925" y="488" width="60" height="32" rx="16.0" fill="#D5E9F4"/>
+<text x="955.0" y="509.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Issue</text>
+<rect x="990" y="488" width="68" height="32" rx="16.0" fill="#D5E9F4"/>
+<text x="1024.0" y="509.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">People</text>
+<rect x="1063" y="488" width="80" height="32" rx="16.0" fill="#D5E9F4"/>
+<text x="1103.0" y="509.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Context</text>
+<rect x="1148" y="488" width="85" height="32" rx="16.0" fill="#E6E9EB"/>
+<text x="1190.5" y="509.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Evidence</text>
+<rect x="1238" y="488" width="86" height="32" rx="16.0" fill="#E9DDF2"/>
+<text x="1281.0" y="509.1" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Reframe</text>
+<path d="M999 549L1101 567L1205 549" stroke="#528B83" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="999" cy="549" r="3" fill="#167F72"/>
+<circle cx="1205" cy="549" r="3" fill="#167F72"/>
+<path d="M999 567L1101 567L1205 567" stroke="#528B83" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="999" cy="567" r="3" fill="#167F72"/>
+<circle cx="1205" cy="567" r="3" fill="#167F72"/>
+<path d="M999 585L1101 567L1205 585" stroke="#528B83" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="999" cy="585" r="3" fill="#167F72"/>
+<circle cx="1205" cy="585" r="3" fill="#167F72"/>
+<circle cx="1101" cy="567" r="6" fill="#142A2D"/>
+<text x="931" y="572" font-size="15" font-weight="400" fill="#142A2D" text-anchor="start">Causes</text>
+<text x="1109" y="598" font-size="15" font-weight="500" fill="#142A2D" text-anchor="middle">Focal issue</text>
+<text x="1215" y="572" font-size="15" font-weight="400" fill="#142A2D" text-anchor="start">Effects</text>
+<text x="1391" y="194" font-size="28" font-weight="700" fill="#142A2D" text-anchor="start">Direction of inquiry</text>
+<text x="1391" y="222" font-size="17" font-weight="400" fill="#536668" text-anchor="start">Where each method directs attention</text>
+<text x="1391" y="249" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Inspect direction</text>
+<text x="1391" y="268" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">of change</text>
+<circle cx="1669" cy="252" r="5" fill="#142A2D"/>
+<circle cx="1869" cy="252" r="5" fill="#167F72"/>
+<path d="M1677 252H1860" stroke="#167F72" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1676 260Q1769.0 304 1863 260" stroke="#167F72" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="1769.0" y="243" font-size="15" font-weight="500" fill="#167F72" text-anchor="middle">Tension</text>
+<text x="1391" y="312" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Investigate stakeholder</text>
+<text x="1391" y="331" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">progress</text>
+<circle cx="1669" cy="315" r="5" fill="#142A2D"/>
+<path d="M1677 315H1869" stroke="#167F72" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1719" y="302" width="10" height="26" rx="3" fill="#BCE2D5"/>
+<path d="M1724 302v26" stroke="#167F72" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1772" y="302" width="10" height="26" rx="3" fill="#BCE2D5"/>
+<path d="M1777 302v26" stroke="#167F72" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1824" y="302" width="10" height="26" rx="3" fill="#BCE2D5"/>
+<path d="M1829 302v26" stroke="#167F72" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1391" y="375" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Expand possible</text>
+<text x="1391" y="394" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">interpretations</text>
+<circle cx="1669" cy="378" r="5" fill="#142A2D"/>
+<path d="M1677 378Q1764 355 1869 355" stroke="#167F72" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1677 378Q1764 378 1869 378" stroke="#167F72" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1677 378Q1764 401 1869 401" stroke="#167F72" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1391" y="438" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Examine inward</text>
+<text x="1391" y="457" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">and outward</text>
+<circle cx="1769.0" cy="441" r="24" fill="#D6EDE1" stroke="#167F72" stroke-width="2"/>
+<circle cx="1769.0" cy="441" r="5" fill="#142A2D"/>
+<path d="M1674 441H1740.0 M1864 441H1798.0" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1769.0 404v23 M1769.0 478v-23" stroke="#167F72" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1391" y="501" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Compare perspectives</text>
+<circle cx="1669" cy="483" r="4" fill="#167F72"/>
+<path d="M1677 483H1854" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1869" cy="483" r="4" fill="#142A2D"/>
+<circle cx="1669" cy="504" r="4" fill="#167F72"/>
+<path d="M1677 504H1854" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1869" cy="504" r="4" fill="#142A2D"/>
+<circle cx="1669" cy="525" r="4" fill="#167F72"/>
+<path d="M1677 525H1854" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1869" cy="525" r="4" fill="#142A2D"/>
+<path d="M1831 479v50" stroke="#536668" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<text x="1391" y="564" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Explore causes</text>
+<text x="1391" y="583" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">and consequences</text>
+<circle cx="1669" cy="546" r="4" fill="#167F72"/>
+<circle cx="1869" cy="546" r="4" fill="#167F72"/>
+<path d="M1674 546L1769.0 567L1864 546" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1669" cy="567" r="4" fill="#167F72"/>
+<circle cx="1869" cy="567" r="4" fill="#167F72"/>
+<path d="M1674 567L1769.0 567L1864 567" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1669" cy="588" r="4" fill="#167F72"/>
+<circle cx="1869" cy="588" r="4" fill="#167F72"/>
+<path d="M1674 588L1769.0 567L1864 588" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1769.0" cy="567" r="6" fill="#142A2D"/>
+<text x="1391" y="634" font-size="15" font-weight="400" fill="#536668" text-anchor="start">Conceptual orientations, not measured dynamics.</text>
+<circle cx="781" cy="632" r="6" fill="#D5E9F4"/>
+<text x="792" y="637" font-size="14" font-weight="500" fill="#536668" text-anchor="start">Grounding</text>
+<circle cx="902" cy="632" r="6" fill="#E9DDF2"/>
+<text x="913" y="637" font-size="14" font-weight="500" fill="#536668" text-anchor="start">Exploration</text>
+<circle cx="1023" cy="632" r="6" fill="#F5E4C2"/>
+<text x="1034" y="637" font-size="14" font-weight="500" fill="#536668" text-anchor="start">Diagnosis</text>
+<circle cx="1144" cy="632" r="6" fill="#D6EDE1"/>
+<text x="1155" y="637" font-size="14" font-weight="500" fill="#536668" text-anchor="start">Direction</text>
+<circle cx="1265" cy="632" r="6" fill="#E6E9EB"/>
+<text x="1276" y="637" font-size="14" font-weight="500" fill="#536668" text-anchor="start">Measurement</text>
+</g><g transform="translate(0 58)">
+<text x="46" y="680" font-size="17" font-weight="750" fill="#167F72" text-anchor="start">02   SELECT AND CONNECT</text>
+<text x="46" y="715" font-size="28" font-weight="700" fill="#142A2D" text-anchor="start">Methodological pathways</text>
+<text x="46" y="741" font-size="17" font-weight="400" fill="#536668" text-anchor="start">Different tools produce knowledge that can feed the same or different methods.</text>
+<text x="46" y="770" font-size="15" font-weight="650" fill="#536668" text-anchor="start">Framing method</text>
+<text x="282" y="770" font-size="15" font-weight="650" fill="#536668" text-anchor="start">Candidate knowledge</text>
+<text x="710" y="770" font-size="15" font-weight="650" fill="#536668" text-anchor="start">Potential application</text>
+<path d="M175 869C218 869 234 886 279 886" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 869C218 869 234 917 279 917" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 906C218 906 234 948 279 948" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 943C218 943 234 979 279 979" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 795C218 795 234 855 279 855" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 795C218 795 234 793 279 793" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 980C218 980 234 917 279 917" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 832C218 832 234 824 279 824" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 832C218 832 234 855 279 855" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route-ids="p01"><title>p01 T D: Map actor-specific needs to customer jobs and add pains and gains; adapt for public value and rights.</title>
+<path d="M518 793C584 793 642 790 701 790" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612.125 786.5l5 5 -5 5 -5 -5z" fill="#167F72"/>
+</g>
+<g data-route-ids="p02"><title>p02 R P: Retain actor, context and evidence; validate before making design decisions.</title>
+<path d="M518 793C584 793 642 817 701 817" stroke="#849D98" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-route-ids="p03;s03"><title>p03 T D: Formulate an objective and add measurable key results. | s03 T P: Check goal ownership; formulate objective and key results, using metrics where relevant.</title>
+<path d="M518 855C584 855 642 844 701 844" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612.125 844.5l5 5 -5 5 -5 -5z" fill="#167F72"/>
+</g>
+<g data-route-ids="p04;s04"><title>p04 T D: Add actors, behaviour changes and candidate interventions. | s04 T P: Identify relevant actors, behavioural changes and potential interventions; outcomes may require revision.</title>
+<path d="M518 855C584 855 642 871 701 871" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612.125 858.0l5 5 -5 5 -5 -5z" fill="#167F72"/>
+</g>
+<g data-route-ids="p05;s05"><title>p05 T P: Add causal mechanisms, assumptions, context and evidence; do not infer causality from outcome alone. | s05 T P: Develop an intervention theory with causal mechanisms, assumptions and evidence beyond the stated outcomes.</title>
+<path d="M518 855C584 855 642 898 701 898" stroke="#849D98" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612.125 871.5l5 5 -5 5 -5 -5z" fill="#849D98"/>
+</g>
+<g data-route-ids="s01"><title>s01 R P: Reuse stakeholder job where customer profile and meaning fit; add pains and gains.</title>
+<path d="M518 824C584 824 642 790 701 790" stroke="#849D98" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-route-ids="s02"><title>s02 T P: Translate jobs to evidenced solution-neutral user needs where appropriate; consider obligations and constrained agency.</title>
+<path d="M518 824C584 824 642 817 701 817" stroke="#849D98" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612.125 815.5l5 5 -5 5 -5 -5z" fill="#849D98"/>
+</g>
+<g data-route-ids="g01"><title>g01 Q P: Use alternative accounts to investigate system structure and dependencies.</title>
+<path d="M518 886C584 886 642 925 701 925" stroke="#849D98" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+</g>
+<g data-route-ids="g02;t01"><title>g02 T P: Develop a causal account of a proposed intervention, with context and evidence. | t01 T P: Problem causes are not intervention mechanisms; add causal pathways and test assumptions.</title>
+<path d="M518 917C584 917 642 898 701 898" stroke="#849D98" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612.125 902.5l5 5 -5 5 -5 -5z" fill="#849D98"/>
+</g>
+<g data-route-ids="m01"><title>m01 Q D: Publisher recommends stakeholder identification; investigate missing groups and unequal effects.</title>
+<path d="M518 948C584 948 642 952 701 952" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+</g>
+<g data-route-ids="n01"><title>n01 Q P: Translate gaps and competing perspectives into research questions and an evidence plan.</title>
+<path d="M518 979C584 979 642 979 701 979" stroke="#849D98" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+</g>
+<g data-route-ids="t02;g03"><title>t02 T D: Translate selected negative conditions into desired states; assess feasibility and avoid mechanical inversion. | g03 T P: First develop a provisional causal account; consider which desired changes are meaningful, feasible and evidenced rather than simply inverting problems.</title>
+<path d="M518 917C584 917 642 1006 701 1006" stroke="#167F72" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612.125 956.5l5 5 -5 5 -5 -5z" fill="#167F72"/>
+</g>
+<text x="46" y="800" font-size="17" font-weight="650" fill="#142A2D" text-anchor="start">PIC</text>
+<circle cx="175" cy="795" r="3.5" fill="#167F72"/>
+<text x="46" y="837" font-size="17" font-weight="650" fill="#142A2D" text-anchor="start">Strategyzer</text>
+<circle cx="175" cy="832" r="3.5" fill="#167F72"/>
+<text x="46" y="874" font-size="17" font-weight="650" fill="#142A2D" text-anchor="start">Griffith</text>
+<circle cx="175" cy="869" r="3.5" fill="#167F72"/>
+<text x="46" y="911" font-size="17" font-weight="650" fill="#142A2D" text-anchor="start">MITRE</text>
+<circle cx="175" cy="906" r="3.5" fill="#167F72"/>
+<text x="46" y="948" font-size="17" font-weight="650" fill="#142A2D" text-anchor="start">Nesta</text>
+<circle cx="175" cy="943" r="3.5" fill="#167F72"/>
+<text x="46" y="985" font-size="17" font-weight="650" fill="#142A2D" text-anchor="start">Problem Tree</text>
+<circle cx="175" cy="980" r="3.5" fill="#167F72"/>
+<rect x="279" y="781" width="239" height="24" rx="12.0" fill="#D6EDE1"/>
+<text x="398.5" y="798.44" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">User needs</text>
+<rect x="279" y="812" width="239" height="24" rx="12.0" fill="#D6EDE1"/>
+<text x="398.5" y="829.44" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Jobs</text>
+<rect x="279" y="843" width="239" height="24" rx="12.0" fill="#D6EDE1"/>
+<text x="398.5" y="860.44" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Outcomes</text>
+<rect x="279" y="874" width="239" height="24" rx="12.0" fill="#E9DDF2"/>
+<text x="398.5" y="891.44" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Alternative frames</text>
+<rect x="279" y="905" width="239" height="24" rx="12.0" fill="#F5E4C2"/>
+<text x="398.5" y="922.44" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Causal hypotheses</text>
+<rect x="279" y="936" width="239" height="24" rx="12.0" fill="#F5E4C2"/>
+<text x="398.5" y="953.44" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Exclusions / barriers</text>
+<rect x="279" y="967" width="239" height="24" rx="12.0" fill="#D5E9F4"/>
+<text x="398.5" y="984.44" font-size="16" font-weight="500" fill="#142A2D" text-anchor="middle">Evidence gaps</text>
+<circle cx="701" cy="790" r="3.5" fill="#167F72"/>
+<text x="713" y="795" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Value Proposition Design</text>
+<circle cx="701" cy="817" r="3.5" fill="#167F72"/>
+<text x="713" y="822" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Service / solution design</text>
+<circle cx="701" cy="844" r="3.5" fill="#167F72"/>
+<text x="713" y="849" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">OKRs</text>
+<circle cx="701" cy="871" r="3.5" fill="#167F72"/>
+<text x="713" y="876" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Impact Mapping</text>
+<circle cx="701" cy="898" r="3.5" fill="#167F72"/>
+<text x="713" y="903" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Theory of Change</text>
+<circle cx="701" cy="925" r="3.5" fill="#167F72"/>
+<text x="713" y="930" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Systems inquiry</text>
+<circle cx="701" cy="952" r="3.5" fill="#167F72"/>
+<text x="713" y="957" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Stakeholder mapping</text>
+<circle cx="701" cy="979" r="3.5" fill="#167F72"/>
+<text x="713" y="984" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Research planning</text>
+<circle cx="701" cy="1006" r="3.5" fill="#167F72"/>
+<text x="713" y="1011" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Objectives Tree</text>
+<text x="46" y="1030" font-size="15" font-weight="500" fill="#536668" text-anchor="start">Solid = reuse  ·  Diamond = transform  ·  Dashed = further inquiry</text>
+<text x="46" y="1050" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Dark = at least one documented pairing; light = proposed. Proposed routes require further checking.</text>
+<text x="1150" y="715" font-size="28" font-weight="700" fill="#142A2D" text-anchor="start">Context changes the choice</text>
+<text x="1150" y="741" font-size="17" font-weight="400" fill="#536668" text-anchor="start">Select according to uncertainty, constraints and authority.</text>
+<text x="1150" y="775" font-size="20" font-weight="700" fill="#142A2D" text-anchor="start">Open exploration</text>
+<text x="1150" y="852" font-size="16" font-weight="400" fill="#536668" text-anchor="start">Direction still negotiable.</text>
+<text x="1150" y="871" font-size="16" font-weight="400" fill="#536668" text-anchor="start">Explore competing frames.</text>
+<text x="1518" y="775" font-size="20" font-weight="700" fill="#142A2D" text-anchor="start">Targeted inspection</text>
+<text x="1518" y="852" font-size="16" font-weight="400" fill="#536668" text-anchor="start">Delivery already underway.</text>
+<text x="1518" y="871" font-size="16" font-weight="400" fill="#536668" text-anchor="start">Reopen a consequential assumption.</text>
+<circle cx="1162" cy="815" r="5" fill="#142A2D"/>
+<path d="M1170 815Q1270 792 1440 792" stroke="#167F72" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1440" cy="792" r="3.5" fill="#167F72"/>
+<path d="M1170 815Q1270 804 1440 804" stroke="#167F72" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1440" cy="804" r="3.5" fill="#167F72"/>
+<path d="M1170 815Q1270 815 1440 815" stroke="#167F72" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1440" cy="815" r="3.5" fill="#167F72"/>
+<path d="M1170 815Q1270 826 1440 826" stroke="#167F72" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1440" cy="826" r="3.5" fill="#167F72"/>
+<path d="M1170 815Q1270 838 1440 838" stroke="#167F72" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1440" cy="838" r="3.5" fill="#167F72"/>
+<path d="M1528 815H1848" stroke="#A8B7B4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1528" cy="815" r="4" fill="#142A2D"/>
+<circle cx="1608" cy="815" r="4" fill="#142A2D"/>
+<circle cx="1688" cy="815" r="4" fill="#142A2D"/>
+<circle cx="1768" cy="815" r="4" fill="#142A2D"/>
+<circle cx="1848" cy="815" r="4" fill="#142A2D"/>
+<circle cx="1688" cy="815" r="23" fill="#D6EDE1" stroke="#167F72" stroke-width="2"/>
+<circle cx="1688" cy="815" r="4" fill="#167F72"/>
+<path d="M1688 792Q1768 766 1848 815" stroke="#167F72" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="1150" y="902" font-size="20" font-weight="700" fill="#142A2D" text-anchor="start">Candidate collaborative outcomes</text>
+<text x="1150" y="925" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Selected associations from MT Genome Outcomes Framework v1.4</text>
+<text x="1150" y="950" font-size="15" font-weight="650" fill="#142A2D" text-anchor="start">PIC</text>
+<text x="1265" y="950" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Gap identification · synthesis</text>
+<text x="1150" y="973" font-size="15" font-weight="650" fill="#142A2D" text-anchor="start">Strategyzer</text>
+<text x="1265" y="973" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Analysis · understanding</text>
+<text x="1150" y="996" font-size="15" font-weight="650" fill="#142A2D" text-anchor="start">Griffith</text>
+<text x="1265" y="996" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Sense-making · option exploration</text>
+<text x="1515" y="950" font-size="15" font-weight="650" fill="#142A2D" text-anchor="start">MITRE</text>
+<text x="1630" y="950" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Critical thinking · inclusivity</text>
+<text x="1515" y="973" font-size="15" font-weight="650" fill="#142A2D" text-anchor="start">Nesta</text>
+<text x="1630" y="973" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Perception shifting</text>
+<text x="1515" y="996" font-size="15" font-weight="650" fill="#142A2D" text-anchor="start">Problem Tree</text>
+<text x="1630" y="996" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Analysis · synthesis</text>
+<text x="1150" y="1030" font-size="15" font-weight="500" fill="#536668" text-anchor="start">Consider: existing work · permission to challenge · safety · time.</text>
+<text x="1150" y="1050" font-size="14" font-weight="400" fill="#536668" text-anchor="start">Associations are intended outcomes, not measured effects.</text>
+</g><g transform="translate(0 100)">
+<text x="46" y="1085" font-size="17" font-weight="750" fill="#167F72" text-anchor="start">03   COMPOSE A NEW INQUIRY</text>
+<text x="46" y="1117" font-size="26" font-weight="700" fill="#142A2D" text-anchor="start">Can information alone</text>
+<text x="46" y="1148" font-size="26" font-weight="700" fill="#142A2D" text-anchor="start">enable people to act?</text>
+<text x="46" y="1174" font-size="17" font-weight="400" fill="#536668" text-anchor="start">Select only the moves needed for this inquiry.</text>
+<text x="600" y="1096" font-size="16" font-weight="650" fill="#142A2D" text-anchor="start">PIC</text>
+<rect x="600" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="627" y="1106" width="23" height="15" rx="4" fill="#D6EDE1"/>
+<rect x="654" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="681" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="708" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="735" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<path d="M638.5 1123V1133" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="600" y="1136" width="290" height="34" rx="8" fill="#D6EDE1"/>
+<text x="745" y="1158" font-size="17" font-weight="650" fill="#142A2D" text-anchor="middle">Inspect outcome</text>
+<path d="M894 1153H910" stroke="#167F72" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="915" y="1096" font-size="16" font-weight="650" fill="#142A2D" text-anchor="start">Strategyzer</text>
+<rect x="915" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="942" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="969" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="996" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1023" y="1106" width="23" height="15" rx="4" fill="#F5E4C2"/>
+<rect x="1050" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<path d="M1034.5 1123V1133" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="915" y="1136" width="290" height="34" rx="8" fill="#F5E4C2"/>
+<text x="1060" y="1158" font-size="17" font-weight="650" fill="#142A2D" text-anchor="middle">Identify enablers</text>
+<path d="M1209 1153H1225" stroke="#167F72" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1230" y="1096" font-size="16" font-weight="650" fill="#142A2D" text-anchor="start">MITRE</text>
+<rect x="1230" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1257" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1284" y="1106" width="23" height="15" rx="4" fill="#E9DDF2"/>
+<rect x="1311" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1338" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1365" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<path d="M1295.5 1123V1133" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1230" y="1136" width="290" height="34" rx="8" fill="#E9DDF2"/>
+<text x="1375" y="1158" font-size="17" font-weight="650" fill="#142A2D" text-anchor="middle">Examine contribution</text>
+<path d="M1524 1153H1540" stroke="#167F72" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1545" y="1096" font-size="16" font-weight="650" fill="#142A2D" text-anchor="start">Griffith</text>
+<rect x="1545" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1572" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1599" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1626" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1653" y="1106" width="23" height="15" rx="4" fill="#F0F2F1"/>
+<rect x="1680" y="1106" width="23" height="15" rx="4" fill="#D5E9F4"/>
+<path d="M1691.5 1123V1133" stroke="#167F72" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1545" y="1136" width="290" height="34" rx="8" fill="#D5E9F4"/>
+<text x="1690" y="1158" font-size="17" font-weight="650" fill="#142A2D" text-anchor="middle">Design a low-cost test</text>
+<text x="600" y="1189" font-size="17" font-weight="500" fill="#142A2D" text-anchor="start">Compare information alone with information plus human support.</text>
+<path d="M1835 1174V1205H600V1198" stroke="#167F72" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<rect x="1010" y="1193" width="410" height="23" rx="4" fill="#FFFFFF"/>
+<text x="1215" y="1210" font-size="16" font-weight="500" fill="#167F72" text-anchor="middle">Learning can revise the original frame</text>
+</g>
+<text x="46" y="1366" font-size="17" font-weight="750" fill="#142A2D" text-anchor="start">MT GENOME / HAPPYGENERALIST</text>
+<text x="1874" y="1366" font-size="17" font-weight="500" fill="#536668" text-anchor="end">Exploratory comparative analysis. Not a performance ranking.</text>
+<text x="46" y="1397" font-size="16" font-weight="400" fill="#536668" text-anchor="start">Sources: Happygeneralist • Strategyzer • Griffith Centre for Systems Innovation (Burkett, 2023) • MITRE Innovation Toolkit • Nesta DIY Toolkit • ODI (2009)</text>
+<text x="1874" y="1420" font-size="14" font-weight="650" fill="#536668" text-anchor="end">21 DEC 2026</text>
+</svg>
