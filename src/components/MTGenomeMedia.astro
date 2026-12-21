@@ -2,11 +2,18 @@
 import ResponsiveImage from './ResponsiveImage.astro'
 interface Props { name: string; alt: string; caption?: string; comparison?: boolean }
 const { name, alt, caption, comparison = false } = Astro.props
-const src = `labs/mt-genome/${name}.png`
+const src = `labs/mt-genome/${name}.${comparison ? 'png' : 'webp'}`
 const downloadBase = `${import.meta.env.BASE_URL}downloads/labs/mt-genome/`
 ---
 <div class:list={['genome-media', { 'genome-media--comparison': comparison }]}>
-  <ResponsiveImage src={src} alt={alt} caption={caption} variant="standard" sizes={comparison ? '(min-width: 1440px) 1360px, calc(100vw - 4rem)' : '(min-width: 1100px) 240px, calc(100vw - 4rem)'} widths={comparison ? [480, 768, 1024, 1440, 1920] : [160]} />
+  <ResponsiveImage
+    src={src}
+    alt={alt}
+    caption={caption}
+    variant="standard"
+    sizes={comparison ? '(min-width: 1440px) 1360px, calc(100vw - 4rem)' : '240px'}
+    widths={comparison ? [480, 768, 1024, 1440, 1920] : [240, 480, 720]}
+  />
   {comparison && <p class="media-links"><a href={`${downloadBase}problem-framing-comparison.png`}>View full-resolution image</a> · <a href={`${downloadBase}problem-framing-comparison.png`} download>Download PNG</a> · <a href={`${downloadBase}problem-framing-comparison.svg`} download>Download SVG</a></p>}
 </div>
 <style>
